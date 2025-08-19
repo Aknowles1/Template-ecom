@@ -1,0 +1,23 @@
+# dependencies / OS
+.DS_Store
+Thumbs.db
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor
+.vscode/
+.idea/
+
+# builds
+dist/
+build/
+.cache/
+
+# misc
+.env
+.env.*
+**/.DS_Store

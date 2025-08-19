@@ -1,0 +1,33 @@
+:root {
+  /* Brand */
+  --color-bg: #0f172a; /* slate-900 */
+  --color-panel: #0b1220; /* slightly darker */
+  --color-elev: #111827; /* slate-800 */
+  --color-text: #e5e7eb; /* gray-200 */
+  --color-text-dim: #9ca3af; /* gray-400 */
+  --color-accent: #22d3ee; /* cyan-400 */
+  --color-accent-strong: #06b6d4; /* cyan-500 */
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+
+  /* Layout */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.25);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.35);
+  --ring: 0 0 0 2px rgba(34,211,238,.35);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root { /* kept dark theme primary; light optional */ }
+}
+
